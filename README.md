@@ -135,7 +135,7 @@ Este sistema tem como objetivo auxiliar as pessoas na administração de seus re
 
  - **Armazenamento Permanente de Dados:** implementar um **banco de dados** para armazenar as movimentações financeiras, permitindo que os registros sejam mantidos mesmo após o **encerramento do programa**. Atualmente, **os dados são armazenados de forma temporária** enquanto o programa está sendo executado.
  - **Edição e Exclusão de Movimentações:** permitir que o usuário **altere ou remova** registros cadastrados anteriormente.
- - **Filtros de consulta:** possibilitar a pesquisa de movimentações por **tipo** (receita ou despesa).
+ - **Filtro de Consulta:** possibilitar a pesquisa de movimentações por **tipo** (receita ou despesa).
 
 ## Autor
 
