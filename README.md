@@ -111,7 +111,7 @@ Este sistema tem como objetivo auxiliar as pessoas na administração de seus re
 > Agora, com o programa rodando, vamos aprender a **cadastrar movimentações financeiras**, começando com o cadastro de uma **receita** (dinheiro que você recebeu).
 
  - Na tela de cadastro, selecione o tipo **Receita**.
- - Informe uma descrição, como por exemplo, **"Salário do mês"**, o seu respectivo **valor** e uma **date válida**, no formato apresentado anteriormente (**dd/MM/yyyy**).
+ - Informe uma descrição, como por exemplo, **"Salário do mês"**, o seu respectivo **valor** e uma **data válida**, no formato apresentado anteriormente (**dd/MM/yyyy**).
  - Clique no botão **Salvar** para registrar a movimentação.
  - Em seguida, realize outro **cadastro**, selecionando o tipo **Despesa**.
  - Informe uma **descrição**, como por exemplo, **"Mercado"**, o respectivo **valor** e a **date**.
