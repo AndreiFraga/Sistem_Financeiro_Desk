@@ -114,7 +114,7 @@ Este sistema tem como objetivo auxiliar as pessoas na administração de seus re
  - Informe uma descrição, como por exemplo, **"Salário do mês"**, o seu respectivo **valor** e uma **data válida**, no formato apresentado anteriormente (**dd/MM/yyyy**).
  - Clique no botão **Salvar** para registrar a movimentação.
  - Em seguida, realize outro **cadastro**, selecionando o tipo **Despesa**.
- - Informe uma **descrição**, como por exemplo, **"Mercado"**, o respectivo **valor** e a **date**.
+ - Informe uma **descrição**, como por exemplo, **"Mercado"**, o respectivo **valor** e a **data**.
  - Clique novamente em **Salvar** para registrar a movimentação.
  - E **pronto**, você **acabou de concluir o seu primeiro cadastro de receita e o seu primeiro cadastro de despesa**.
 
