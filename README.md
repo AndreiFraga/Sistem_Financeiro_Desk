@@ -11,7 +11,7 @@ Este sistema tem como objetivo auxiliar as pessoas na administração de seus re
 
 > Durante o cadastro, o usuário deve selecionar o tipo de cadastro que ele deseja fazer **(receita ou despesa)**. Além disso, o usuário também deve informar uma breve **descrição,** como **salário do mês, mercado, internet e luz**, além de fornecer o **valor** e a **data**.
 
-> A date deve ser informada no formato **dd/MM/yyyy**, sendo **dd** a representação do dia, com dois dígitos; **MM** a representação do mês, também com dois dígitos; e **yyyy** a representação do ano, com quatro dígitos. Caso o usuário esqueça de preencher qualquer um dos campos, o programa apresentará uma mensagem de aviso, solicitando que o usuário preencha os campos que faltam.
+> A data deve ser informada no formato **dd/MM/yyyy**, sendo **dd** a representação do dia, com dois dígitos; **MM** a representação do mês, também com dois dígitos; e **yyyy** a representação do ano, com quatro dígitos. Caso o usuário esqueça de preencher qualquer um dos campos, o programa apresentará uma mensagem de aviso, solicitando que o usuário preencha os campos que faltam.
 
 > Após o cadastro, o usuário pode acessar uma tabela que apresenta todas as movimentações registradas anteriormente, incluindo seu **ID, tipo, descrição, valor e date**, organizadas na ordem em que foram cadastradas.
 
