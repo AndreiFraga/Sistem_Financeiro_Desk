@@ -137,6 +137,9 @@ Este sistema tem como objetivo auxiliar as pessoas na administração de seus re
  - **Edição e Exclusão de Movimentações:** permitir que o usuário **altere ou remova** registros cadastrados anteriormente.
  - **Filtro de Consulta:** possibilitar a pesquisa de movimentações por **tipo** (receita ou despesa).
 
+## Link do Vídeo: 
+> Infelizmente ainda não consegui enviar o vídeo no YouTube. Enviei um e-mail para você, sor.
+
 ## Autor
 
 > Projeto desenvolvido por **Andrei**, estudante do **Terceiro Ano do curso Técnico em Informática Integrado ao Ensino Médio do Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul (IFRS) – Campus Rolante**, como um trabalho avaliativo referente à disciplina de **Programação III**. 
