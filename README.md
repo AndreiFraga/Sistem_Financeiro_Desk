@@ -140,7 +140,9 @@ Este sistema tem como objetivo auxiliar as pessoas na administração de seus re
 ## Link do Vídeo: 
 > Segue o link de um vídeo explicativo no YouTube sobre o projeto: https://youtu.be/q023-Vp-5Rg
 
-> Para qualquer questão referente ao vídeo ou ao trabalho, estou disponível no e-mail. Enviei um e-mail para você professor, ontem à noite.
+> Para qualquer questão referente ao vídeo ou ao trabalho, estou a disposição.
+
+> Obs.: anteriormente, enviei alguns e-mails para você, professor, para atualizá-lo sobre a situação do meu vídeo. Caso ocorra algum imprevisto, podemos conversar por e-mail, ou presencialmente em nossa próxima aula. 
 
 ## Autor
 
