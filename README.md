@@ -138,7 +138,9 @@ Este sistema tem como objetivo auxiliar as pessoas na administração de seus re
  - **Filtro de Consulta:** possibilitar a pesquisa de movimentações por **tipo** (receita ou despesa).
 
 ## Link do Vídeo: 
-> Infelizmente ainda não consegui enviar o vídeo no YouTube. Enviei um e-mail para você, sor.
+> Segue o link de um vídeo explicativo no YouTube sobre o projeto: https://youtu.be/q023-Vp-5Rg
+
+> Para qualquer questão referente ao vídeo ou ao trabalho, estou disponível no e-mail. Enviei um e-mail para você professor, ontem à noite.
 
 ## Autor
 
